@@ -35,19 +35,19 @@
 |04|Machine should be portable|
 |05|Machine should be good-looking|
 ## Problem definition version 1.1
-Design a semi-automatic cup  crusher machine, it should be hygienic,  portable & user friendly, machine must not exceed the volume more then 1 ft * 
- 1 ft * 1 ft,it should be able to crush 2 cups at a time, budget should be around 1500 rs and it should work 3 hours continuously.
+Design a semi-automatic cup  crusher machine, it should be hygienic,  portable & user friendly, machine must not exceed the volume more then 1ft x
+ 1ft x 1ft,it should be able to crush 2 cups at a time, budget should be around 1500 rs and it should work 3 hours continuously.
 ## 1.4 Identify Constraints
          table 4:Identified Constraints 
 |SI.No|   Constraints|
 |-----|--------------|
 |01|Weight of machine should be 2 Kg|
-|02|Dimensions of machine 1 ft * 1 ft * 1 ft|
+|02|Dimensions of machine 1ft x 1ft x 1ft|
 |30|Budget of machine, 1500 rs|
 |04|Within a month machine should manufacture|
 |05|Machine should work continuously for 3 hours|
 ## Problem definition version 1.2
-Design a semi-automatic cup crusher machine, it should be hygienic, portable & user friendly, machine must not exceed the volume more then 1 ft * 1 ft * 1 ft, it should be able to crush 2 cups at a time, budget should be around 1500 rs and it should work 3 hour continuously.
+Design a semi-automatic cup crusher machine, it should be hygienic, portable & user friendly, machine must not exceed the volume more then 1ft x 1ft x 1ft, it should be able to crush 2 cups at a time, budget should be around 1500 rs and it should work 3 hour continuously.
 ## 1.5 Establish Functions
           table 5: Identified function
 |SI.No|     Function|
@@ -57,6 +57,6 @@ Design a semi-automatic cup crusher machine, it should be hygienic, portable & u
 |03|IT should give an indication  to the user when the process is completed|
 |04|Machine should have sensor so that it should only crush paper cups, no other things|
 ## Problem definition version 1.3
-Design a semi-automatic cup crusher machine, it should be hygienic, portable & user friendly, machine must not exceed the volume more then 1 ft * 1 ft * 1 ft, it should be able to crush 2 cups at a time, budget should be around 1500 rs and it should work 3 hours continously.
+Design a semi-automatic cup crusher machine, it should be hygienic, portable & user friendly, machine must not exceed the volume more then 1ft x 1ft x 1ft, it should be able to crush 2 cups at a time, budget should be around 1500 rs and it should work 3 hours continously.
 
 
