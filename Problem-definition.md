@@ -47,7 +47,7 @@ Design a semi-automatic paper cup crushing machine, It should be portable & user
 |04|Within a month machine should manufacture.|
 |05|Machine should work continuously for 3 hours.|
 ## Problem definition version 1.2
-Design a semiautomatic paper cup crushing machine. Machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft. The budget of machine should not exceed more than 2500. Machine should work for 3 hours without any interruption 
+Design a semiautomatic paper cup crushing machine. Machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft. The budget of machine should not exceed more than 1500rs. Machine should work for 3 hours without any interruption 
 ## 1.5 Establish Functions
           table 5: Identified function
 |SI.No|     Function|
@@ -62,6 +62,7 @@ Design a semiautomatic paper cup crushing machine. Machine should be portable an
 |08|One by one paper cup transfer to the machine for crushing.|
 |09|Machine should give an indication when no cups are present to crush.|
 ## Problem definition version 1.3
+Design a semi -automatic paper cup crushing machine. The machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft.The budget of machine is 1500rs. The machine should crush 1 cup at a time and store the crushed cup into a container. The machine should work for 3 hours without any interruption. 
 
 
 
