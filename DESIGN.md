@@ -1,0 +1,38 @@
+# 2.Conceptual Design and product Architecture
+## 2.1 Establishing Functions
+    Table 1: List of all identified functions.
+|Sl.No| Functions|
+|-----|----------|
+|01|If no paper cups are present to crush machine should give an indication|
+|02|Storing of paper cups to be crushed, above the crushing unit|
+|03|One by one paper cup cup transfer to the crushing unit|
+|04|Stop crushing when dumping container is full|
+|05|Dumping of crushed paper cups must be automatic|
+|06|Storing crushed cups in a container|
+|07|Identification of paper cups|
+|08|Identifying cups are present or not in the storage of crushing|
+|09|Give an indication when the dumping system is fully filled|
+|10|Also it should give an indication when the entire process is completed|
+|11|Machine should work on both battery as well as electricity|
+|12|Work continuously for 3 hours, without any interruptions|
+## 2.2 Function Tree
+
+
+
+
+## 2.3 Function Clustering
+
+
+
+
+
+
+
+## 2.4 Sub System Identified
+       1. Working of machine
+       2. Crushing
+       3. Dumping
+       4. Indication
+       5. Casing
+## 2.5 Establishing Means-Morphological chart
+## 2.6 Concept Generation
