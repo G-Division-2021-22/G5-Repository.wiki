@@ -59,5 +59,5 @@
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/design%202%202022-01-27%20at%205.50.32%20PM.jpeg?raw=true)
 ##  degisn,2
 
-
-     
+   ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/design%203%20%202022-01-27%20at%205.50.32%20PM.jpeg?raw=true)
+##  degisn,3 
