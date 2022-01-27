@@ -1,7 +1,7 @@
 # 1. Introduction G 05 Team
      Table 1:Details from members
-#Staff Incharge Mentor:Vijaya Rayar Sir
-#Group members detail table  
+# Staff Incharge Mentor:Vijaya Rayar Sir
+# Group members detail table  
 |SL. No|Names|Branch|Address|hobbies|Photo|
 |------|-----|------|-------|-------|-----|
 |1.|Laxmi M Sayannavar|CIVIL|Ashraya badavane Gokak|drawing|![](https://github.com/GDIV-G05/Automatic-cup-crusher/blob/main/wiki_images/laxmi.jpg?raw=true)|
