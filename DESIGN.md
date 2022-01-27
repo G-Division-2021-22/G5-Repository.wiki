@@ -37,19 +37,7 @@
 ## 2.5 Establishing Means-Morphological chart
 ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/WhatsApp%20Image%202022-01-27%20at%204.40.08%20PM.jpeg?raw=true)
 
-## 2.6 Pugh chart
-       table 2 pugh chart
-  |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddanta|
-  |-----------------|----------|---------|-------|------|---------|
-  |Arthritis        |  5       |   ++    | ++    | ++   | ++      |
-  |Cost             |  7       |   ++-   | ++-   | ++   | ++-     |
-  | Safety          |  8       |   ++-   | ++    | ++   | ++      |
-  |Maintance        |  5       |   ++-   | +-    | ++-  | ++      |
-  |Storing crushing |  7       |   +--   | --    | ++   | --      |
-  |Semi automatic   |  8       |   ++    | ++-   | ++   |  ++     |
-  |Total            |  40      |         |       |      |         |
-
-## 2.7 Concept Generation
+## 2.6 Concept Generation
 
 
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/design%201%202022-01-27%20at%205.50.31%20PM.jpeg?raw=true)
@@ -64,3 +52,16 @@
 
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/degisn%204%202022-01-27%20at%205.50.31%20PM.jpeg?raw=true)
 ##  degisn,4
+
+
+## 2.7 Pugh chart
+       table 2 pugh chart
+  |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddanta|
+  |-----------------|----------|---------|-------|------|---------|
+  |Arthritis        |  5       |   ++    | ++    | ++   | ++      |
+  |Cost             |  7       |   ++-   | ++-   | ++   | ++-     |
+  | Safety          |  8       |   ++-   | ++    | ++   | ++      |
+  |Maintance        |  5       |   ++-   | +-    | ++-  | ++      |
+  |Storing crushing |  7       |   +--   | --    | ++   | --      |
+  |Semi automatic   |  8       |   ++    | ++-   | ++   |  ++     |
+  |Total            |  40      |         |       |      |         |
