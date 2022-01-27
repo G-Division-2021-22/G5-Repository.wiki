@@ -1,5 +1,5 @@
 # 1. Introduction G 05 Team
-## 1.1 Team Members Detail
+     Table 1:Details from members
 |SL. No|Names|Branch|Address|hobbies|Photo|
 |------|-----|------|-------|-------|-----|
 |1.|Laxmi M Sayannavar|CIVIL|Ashraya badavane Gokak|drawing|![](https://github.com/GDIV-G05/Automatic-cup-crusher/blob/main/wiki_images/laxmi.jpg?raw=true)|
