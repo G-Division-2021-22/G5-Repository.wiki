@@ -48,7 +48,7 @@
 ##  degisn,2 Harsh
 
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/design%203%20%202022-01-27%20at%205.50.32%20PM.jpeg?raw=true)
-##  degisn,3 ##Laxmi
+##  degisn,3 Laxmi
 
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/degisn%204%202022-01-27%20at%205.50.31%20PM.jpeg?raw=true)
 ##  degisn,4 Siddanta
