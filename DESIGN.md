@@ -35,6 +35,7 @@
        4. Indication
        5. Casing
 ## 2.5 Establishing Means-Morphological chart
+![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/WhatsApp%20Image%202022-01-27%20at%204.40.08%20PM.jpeg?raw=true)
 ## 2.6 Concept Generation
 ## 2.7 Pugh chart
        table 2 pugh chart
