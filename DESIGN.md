@@ -37,5 +37,6 @@
 ## 2.5 Establishing Means-Morphological chart
 ## 2.6 Concept Generation
 ## 2.7 Pugh chart
+       table 2 pugh chart
        |Design Objectives| Weight| Harish T| Laxmi |Harsh | Siddanta|
        |-----------------|-------|---------|-------|------|---------|
