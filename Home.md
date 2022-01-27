@@ -1,6 +1,6 @@
 # 1. Introduction G 05 Team
      Table 1:Details from members
-# Staff Incharge Mentor : Vijaya Rayar Sir
+# Staff Incharge Mentor : VIJAY RAYAR SIR
 # Group members detail table  
 |SL. No|Names|Branch|Address|Hobbies|Photo|
 |------|-----|------|-------|-------|-----|
