@@ -23,7 +23,7 @@
 ## 2.3 Function Clustering
 
 
-![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/WhatsApp%20Image%202022-01-27%20at%204.44.54%20PM.jpeg?raw=true)
+![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/fuction%20tree2%202022-01-27%20at%205.49.35%20PM.jpeg?raw=true)
 
 
 
@@ -36,8 +36,8 @@
        5. Casing
 ## 2.5 Establishing Means-Morphological chart
 ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/WhatsApp%20Image%202022-01-27%20at%204.40.08%20PM.jpeg?raw=true)
-## 2.6 Concept Generation
-## 2.7 Pugh chart
+
+## 2.6 Pugh chart
        table 2 pugh chart
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddanta|
   |-----------------|----------|---------|-------|------|---------|
@@ -48,3 +48,8 @@
   |Storing crushing |  7       |   +--   | --    | ++   | --      |
   |Semi automatic   |  8       |   ++    | ++-   | ++   |  ++     |
   |Total            |  40      |         |       |      |         |
+
+## 2.7 Concept Generation
+
+
+   
