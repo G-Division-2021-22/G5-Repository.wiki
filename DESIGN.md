@@ -38,4 +38,4 @@
 ## 2.6 Concept Generation
 ## 2.7 Pugh chart
        |Design Objectives| Weight| Harish T| Laxmi |Harsh | Siddanta|
-       |-----------------|-------|---------|--------------|---------|
+       |-----------------|-------|---------|-------|------|---------|
