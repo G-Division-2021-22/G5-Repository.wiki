@@ -17,7 +17,7 @@
 |12|Work continuously for 3 hours, without any interruptions|
 ## 2.2 Function Tree
 
-
+![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/WhatsApp%20Image%202022-01-27%20at%204.41.19%20PM.jpeg?raw=true)
 
 
 ## 2.3 Function Clustering
