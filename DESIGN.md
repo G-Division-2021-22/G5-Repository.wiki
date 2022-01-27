@@ -39,7 +39,7 @@
 
 ## 2.6 Concept Generation
 
-##Design,1harish
+## Design,1harish
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/design%201%202022-01-27%20at%205.50.31%20PM.jpeg?raw=true)
 ##  degisn,1 Harish T
      
