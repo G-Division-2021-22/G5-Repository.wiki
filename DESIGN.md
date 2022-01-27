@@ -46,4 +46,4 @@
   |Maintance        |  5       |   +-    | +-    | ++   | ++      |
   |Storing crushing |  7       |   --    | --    | ++   | --      |
   |Semi automatic   |  8       |   ++    | --    | ++   |  ++     |
-  |Total            |          |         |       |      |         |
+  |Total            |  40      |         |       |      |         |
