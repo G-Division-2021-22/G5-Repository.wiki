@@ -1,6 +1,6 @@
 # 1. Introduction G 05 Team
      Table 1:Details from members
-# Staff Incharge Mentor:Vijaya Rayar Sir
+# Staff Incharge Mentor: Vijaya Rayar Sir
 # Group members detail table  
 |SL. No|Names|Branch|Address|hobbies|Photo|
 |------|-----|------|-------|-------|-----|
@@ -10,5 +10,3 @@
 |4.|Harish Tippeswami|CIVIL|Near gogte college udyambag bgm|riding bike,football,swimming|![](https://github.com/GDIV-G05/Automatic-cup-crusher/blob/main/wiki_images/G5.png?raw=true)|
 
 
-## 1.2 Staff Incharge Mentor :          
-# VIJAYA SIR
