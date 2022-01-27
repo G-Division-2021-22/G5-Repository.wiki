@@ -54,11 +54,11 @@
 ##  degisn,4
 
 
-## 2.7 Pugh chart
-       table 2 pugh chart
+## 2.7 Pough chart
+       table 2 pough chart
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddanta|
   |-----------------|----------|---------|-------|------|---------|
-  |Arthritis        |  5       |   ++    | ++    | ++   | ++      |
+  |Asthetics        |  5       |   ++    | ++    | ++   | ++      |
   |Cost             |  7       |   ++-   | ++-   | ++   | ++-     |
   | Safety          |  8       |   ++-   | ++    | ++   | ++      |
   |Maintance        |  5       |   ++-   | +-    | ++-  | ++      |
