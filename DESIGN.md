@@ -63,5 +63,5 @@
   | Safety          |  8       |   +    | +    | +   | +      |
   |Maintance        |  5       |   +-   | +-   | +-  | +      |
   |Storing crushing |  7       |   +    | --   | +   | -      |
-  |Semi automatic   |  8       |   +    | +-   | +   |  +     |
-  |Total            |  40      |  28    |   20 |  35 |    33  |
+  |Semi automatic   |  8       |   +    | +    | +   |  +     |
+  |Total            |  40      |  28    |   21 |  35 |    33  |
