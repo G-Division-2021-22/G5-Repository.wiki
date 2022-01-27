@@ -58,10 +58,10 @@
        table 2 pough chart
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddanta|
   |-----------------|----------|---------|-------|------|---------|
-  |Asthetics        |  5       |   ++    | ++    | ++   | ++      |
-  |Cost             |  7       |   ++-   | ++-   | ++   | ++-     |
-  | Safety          |  8       |   ++-   | ++    | ++   | ++      |
-  |Maintance        |  5       |   ++-   | +-    | ++-  | ++      |
-  |Storing crushing |  7       |   +--   | --    | ++   | --      |
-  |Semi automatic   |  8       |   ++    | ++-   | ++   |  ++     |
-  |Total            |  40      |         |       |      |         |
+  |Asthetics        |  5       |   +    | +    | +   | +      |
+  |Cost             |  7       |   +-   | +-   | +   | +      |
+  | Safety          |  8       |   +    | +    | +   | +-     |
+  |Maintance        |  5       |   +-   | +-   | +-  | +      |
+  |Storing crushing |  7       |   +    | --   | +   | -      |
+  |Semi automatic   |  8       |   +    | +-   | +   |  +     |
+  |Total            |  40      |        |      |     |        |
