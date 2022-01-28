@@ -17,8 +17,7 @@
 |12|Work continuously for 3 hours, without any interruptions|
 ## 2.2 Function Tree
                           
-![](https://raw.githubusercontent.com/G-Division-2021-22/G5-Repository/8f3f013b7ac8d2773031448f7a4f1c06c85871c5/function%20ttree12022-01-27%20at%205.50.16%20PM.jpeg)
-
+![](https://raw.githubusercontent.com/G-Division-2021-22/G5-Repository/c40eaf99c4dd6951d5e449d97e6349253f228931/function%20tree%201.jpeg)
 
 ## 2.3 Function Clustering
 
