@@ -22,8 +22,7 @@
 ## 2.3 Function Clustering
 
 
-![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/fuction%20tree2%202022-01-27%20at%205.49.35%20PM.jpeg?raw=true)
-
+![](https://raw.githubusercontent.com/G-Division-2021-22/G5-Repository/1581ebfedab1703b6f6f3e8930c60515dab7491d/function%20tree%202.jpeg)
 
 
 
