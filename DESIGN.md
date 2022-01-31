@@ -16,13 +16,12 @@
 |11|Machine should work on both battery as well as electricity|
 |12|Work continuously for 3 hours, without any interruptions|
 ## 2.2 Function Tree
-                          
-![](https://raw.githubusercontent.com/G-Division-2021-22/G5-Repository/c40eaf99c4dd6951d5e449d97e6349253f228931/function%20tree%201.jpeg)
+![function tree](https://user-images.githubusercontent.com/97503862/151833298-9fe33bf6-3cb1-4487-8411-cc0b9bbf65a9.png)
 
 ## 2.3 Function Clustering
 
 
-![](https://raw.githubusercontent.com/G-Division-2021-22/G5-Repository/1581ebfedab1703b6f6f3e8930c60515dab7491d/function%20tree%202.jpeg)
+![function clustering](https://user-images.githubusercontent.com/97503862/151833374-c2bc35fd-c8cf-42c5-9857-eedb0ecd40b1.png)
 
 
 
