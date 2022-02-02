@@ -3,7 +3,7 @@
 ##   <b><i>Automatic Cup Crusher Machine</b></i>: A cafeteria/canteen is planning to dispose of its used cups to a disposal unit by crushing the cups to minimize the size of the cups during transportation. Design an automatic machine for the same.  
 
 
-|Sl.No| Questions| Answer| Objective/Function/Constraint|
+|Sr.No| Questions| Answer| Objective/Function/Constraint|
 |-----|----------|-------|------------------------------|
 |1.|what type of machine it should be?(automatic/manual)|The machine should be <b>Semiautomatic</b>.| Objective|
 |2.|Work of the machine?| <b><i>To crush paper cups</i></b>.| Objective|
@@ -18,7 +18,7 @@
 |11.|Should the machine work on electric board or on battery?|The machine should work on <b><i>battery</i></b>.| Objective|
 ## 1.2 Basic Survey and requirements 
              Table 2: Observation from a literature survey
-|Sl.No| Observation from Surveys |Requirements|
+|Sr .No| Observation from Surveys |Requirements|
 |-----|--------------------------|------------|
 |1.|Number of cups to be crushed |The machine should crush 2 cups at a time.|
 |2.|Weight of machine |It should be easy to carry and transportable.|
@@ -27,7 +27,7 @@
 |6.|what type of machine it should be (automatic/manual)| Machine should be Semi-Automatic.|
 ## 1.3 Identifying Client's Objectives
           table 3: Objectives identified
-|Sl.No| Objectives|
+|Sr .No| Objectives|
 |-----|-----------|
 |01|Machine should be cost effective and hygienic.|
 |02|Machine should be user friendly.|
@@ -39,7 +39,7 @@ Design a semi-automatic paper cup crushing machine, It should be portable & user
  1ft x 1ft, Machine should be able to crush 2 cups at a time, budget of machine should be around Rs1500  and it should work for 3 hours continuously.
 ## 1.4 Identify Constraints
          table 4:Identified Constraints 
-|SI.No|   Constraints|
+|Sr .No|   Constraints|
 |-----|--------------|
 |01|Weight of machine should be 3-4 Kgs.|
 |02|Dimensions of machine 1ft x 1ft x 1ft.|
@@ -50,7 +50,7 @@ Design a semi-automatic paper cup crushing machine, It should be portable & user
 Design a semiautomatic paper cup crushing machine. Machine should be portable and user friendly which should have a size of 1ft x 1ft x 1ft. The budget of machine should not exceed more than Rs1500. Machine should work for 3 hours without any interruption 
 ## 1.5 Establish Functions
           table 5: Identified function
-|SI.No|     Function|
+|Sr .No|     Function|
 |-----|-------------|
 |01|Machine should have an automatic dumping system after crushing the paper cups.|
 |02|At one time machine should crush  minimum 2 cups.|
