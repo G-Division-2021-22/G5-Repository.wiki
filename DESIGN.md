@@ -56,9 +56,9 @@
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddhant|
   |-----------------|----------|---------|-------|------|---------|
   |Aesthetic        |  5       |   +    | +    | +   | +      |
-  |Cost             |  7       |   +-   | +-   | +   | +      |
-  | Safety          |  8       |   +    | +    | +   | +      |
-  |Maintenance        |  5       |   +-   | +-   | +-  | +      |
-  |Storing crushing |  7       |   +    | +    | +   | -      |
-  |Semi automatic   |  8       |   +    | +    | +   |  +     |
-  |Total            |  40      |  28    |   28 |  35 |    33  |
+  |Cost             |  7       |   +   | +   | +   | +      |
+  | Safety          |  8       |   +    | -    | -   | -      |
+  |Maintenance        |  5       |   -   | +   | +  | +      |
+  |Storing crushing |  7       |   +    | --    | ++   | -      |
+  |Semi automatic   |  8       |   +    | --    | +   |  +     |
+  |Total            |  40      |  31    |   22 |  35 |    31  |
