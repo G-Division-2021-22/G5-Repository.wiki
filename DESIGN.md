@@ -51,8 +51,8 @@
 
 
 
-## 2.7 Pough chart
-       table 2 pough chart
+## 2.7 Pugh Chart
+       table 2 Pugh Chart
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddhant|
   |-----------------|----------|---------|-------|------|---------|
   |Aesthetic        |  5       |   +    | +    | +   | +      |
