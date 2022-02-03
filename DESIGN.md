@@ -36,17 +36,17 @@
 
 ## 2.6 Concept Generation
 
-## Design Concept ,1 Harish T
+## Design Concept ,1) Harish T
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/design%201%202022-01-27%20at%205.50.31%20PM.jpeg?raw=true)
 
      
-## Design Concept, 2 Harsh
+## Design Concept, 2) Harsh
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/design%202%202022-01-27%20at%205.50.32%20PM.jpeg?raw=true)
 
-## Design Concept, 3 Laxmi
+## Design Concept, 3) Laxmi
    ![](https://github.com/GDIV-G05/Automatic-cup-crusher/blob/main/wiki_images/automatic.jpg?raw=true)
 
-## Design Concept, 4 Siddhant
+## Design Concept, 4) Siddhant
    ![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/degisn%204%202022-01-27%20at%205.50.31%20PM.jpeg?raw=true)
 
 
