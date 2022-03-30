@@ -55,13 +55,13 @@
        table 2 Pugh Chart
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddhant|
   |-----------------|----------|---------|-------|------|---------|
-  |Aesthetic        |  5       |   +    | +    | +   | +      |
-  |Cost             |  7       |   +   | +   | +   | +      |
-  | Safety          |  8       |   +    | -    | -   | -      |
-  |Maintenance        |  5       |   -   | +   | +  | +      |
-  |Storing crushing |  7       |   +    | --    | ++   | -      |
-  |Semi automatic   |  8       |   +    | --    | +   |  +     |
-  |Total            |  40      |  31    |   22 |  35 |    31  |
+  |Aesthetic        |  5       |   +    | +    | --   | --      |
+  |Cost             |  9       |   -   | -   | ++   | ++      |
+  | Safety          |  8       |   +    | +    | -   | -      |
+  |Maintenance        |  5       |   --   | --   | +  | +      |
+  |Storing crushing |  8       |   --    | --    | ++   | +      |
+  |Semi automatic   |  8       |   --    | --    | ++   |  +     |
+  |Total            |  43      |  28    |   22 |  35 |    31  |
 
 
 
@@ -69,10 +69,10 @@
 ![project final](https://user-images.githubusercontent.com/97503862/160891779-a98e315b-87b0-4387-8d1b-b25c480584ca.png)
 ![33334](https://user-images.githubusercontent.com/97503862/160891801-f194abde-335c-4591-88db-218df1b1d3be.png)
 ### Parts made from <b><i>Acrylic Sheet:</b></i>
-1.CRUSHER BLADES
+### 1.CRUSHER BLADES
 
 ![123](https://user-images.githubusercontent.com/97503862/160893180-71047831-21e2-469d-8dc1-0458ae8e62ad.png)
 
-2.SEPERATION BETWEEN TWO BLADES
+### 2.SEPERATION BETWEEN TWO BLADES
 
 ![456](https://user-images.githubusercontent.com/97503862/160893415-48c32fd0-f432-4fc4-be93-e9df685c7b22.png)
