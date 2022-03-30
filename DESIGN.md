@@ -70,3 +70,9 @@
 ![33334](https://user-images.githubusercontent.com/97503862/160891801-f194abde-335c-4591-88db-218df1b1d3be.png)
 ### Parts made from <b><i>Acrylic Sheet:</b></i>
 1.CRUSHER BLADES
+
+![123](https://user-images.githubusercontent.com/97503862/160893180-71047831-21e2-469d-8dc1-0458ae8e62ad.png)
+
+2.SEPERATION BETWEEN TWO BLADES
+
+![456](https://user-images.githubusercontent.com/97503862/160893415-48c32fd0-f432-4fc4-be93-e9df685c7b22.png)
