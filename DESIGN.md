@@ -62,3 +62,7 @@
   |Storing crushing |  7       |   +    | --    | ++   | -      |
   |Semi automatic   |  8       |   +    | --    | +   |  +     |
   |Total            |  40      |  31    |   22 |  35 |    31  |
+
+
+
+# 3-D MODEL:
