@@ -68,4 +68,5 @@
 # 3-D MODEL:
 ![project final](https://user-images.githubusercontent.com/97503862/160891779-a98e315b-87b0-4387-8d1b-b25c480584ca.png)
 ![33334](https://user-images.githubusercontent.com/97503862/160891801-f194abde-335c-4591-88db-218df1b1d3be.png)
-Parts made from <b><i>Acrylic Sheet:</b></i>
+### Parts made from <b><i>Acrylic Sheet:</b></i>
+1.CRUSHER BLADES
