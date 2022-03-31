@@ -17,7 +17,7 @@
 |10.|Time given to manufacture the machine?|<b>Within a month</b> it should be manufactured.| Constraint|
 |11.|Should the machine work on electric board or on battery?|The machine should work on <b><i>battery</i></b>.| Objective|
 ## 1.2 Basic Survey and requirements 
-             Table 2: Observation from a literature survey
+             Table 2: Observation from survey
 |Sr .No| Observation from Surveys |Requirements|
 |-----|--------------------------|------------|
 |1.|Number of cups to be crushed |The machine should crush 2 cups at a time.|
