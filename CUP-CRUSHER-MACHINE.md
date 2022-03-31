@@ -29,7 +29,7 @@
           table 3: Objectives identified
 |Sr .No| Objectives|
 |-----|-----------|
-|01|Machine should be cost effective and hygienic.|
+|01|Machine should be cost effective.|
 |02|Machine should be user friendly.|
 |03|Machine should work on both battery and electricity. |
 |04|Machine should be portable.|
