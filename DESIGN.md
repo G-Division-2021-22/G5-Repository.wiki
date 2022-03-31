@@ -55,13 +55,13 @@
        table 2 Pugh Chart
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddhant|
   |-----------------|----------|---------|-------|------|---------|
-  |Aesthetic        |  5       |   +    | +    | --   | --      |
+  |Aesthetic        |  5       |   +    | +    | +  | --      |
   |Cost             |  9       |   -   | -   | ++   | ++      |
   | Safety          |  8       |   +    | +    | -   | -      |
   |Maintenance        |  5       |   --   | --   | +  | +      |
   |Storing crushing |  8       |   --    | --    | ++   | +      |
-  |Semi automatic   |  8       |   --    | --    | ++   |  +     |
-  |Total            |  43      |  28    |   22 |  35 |    31  |
+  |Semi automatic   |  8       |   --    | +    | ++   |  +     |
+  |Total            |  43      |  28    |   30 |  40 |    31  |
 
 
 
