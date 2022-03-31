@@ -35,7 +35,7 @@
 |04|Machine should be portable.|
 |05|Machine should be good-looking.|
 ## Problem definition version 1.1
-Design a semi-automatic paper cup crushing machine, It should be portable & user friendly, machine must not exceed the size more then 2ft x
+Design a semi-automatic paper cup crushing machine, It should be portable & user friendly, machine must not exceed the size more than 2ft x
  2ft x 2ft, Machine should be able to crush 2 cups at a time, budget of machine should be around Rs1500  and it should work for 3 hours continuously.
 ## 1.4 Identify Constraints
          table 4:Identified Constraints 
