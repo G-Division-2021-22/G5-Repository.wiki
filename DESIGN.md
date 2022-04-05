@@ -78,6 +78,7 @@
 ![456](https://user-images.githubusercontent.com/97503862/160893415-48c32fd0-f432-4fc4-be93-e9df685c7b22.png)
 # 3.Electronic parts:
 ## Circuit Diagram
+![](https://github.com/G-Division-2021-22/G5-Repository/blob/main/circit.jpeg?raw=true)
  
 
 
