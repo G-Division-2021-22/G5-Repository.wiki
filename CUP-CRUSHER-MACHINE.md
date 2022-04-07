@@ -1,6 +1,6 @@
 # 1. Problem Definition
 #  Need statement:-
-##   <b><i>Semi Automatic Cup Crusher Machine</b></i>: KLE Cafeteria and KLE Canteen is planning to dispose of its used cups to a disposal unit by crushing the cups to minimize the size of the cups during transportation. Design an semi automatic machine for the same.  
+##   <b><i>Semi-Automatic Cup Crusher Machine</b></i>: KLE Cafeteria and KLE Canteen is planning to dispose of its used cups to a disposal unit by crushing the cups to minimize the size of the cups during transportation. Design an semi automatic machine for the same.  
 
 
 |Sr.No| Questions| Answer| Objective/Function/Constraint|
@@ -35,7 +35,7 @@
 |04|Machine should be portable.|
 |05|Machine should be good-looking.|
 ## Problem definition version 1.1
-Design a semi-automatic paper or plastic cup crushing machine, It should be portable & user friendly, machine must not exceed the size more than 2ft x
+Design a <b>semi-automatic paper or plastic cup crushing machine</b>, It should be portable & user friendly, machine must not exceed the size more than 2ft x
  2ft x 2ft, Machine should be able to crush 2 cups at a time, budget of machine should be around Rs3000  and it should work for 3 hours continuously.
 ## 1.4 Identify Constraints
          table 4:Identified Constraints 
@@ -47,7 +47,7 @@ Design a semi-automatic paper or plastic cup crushing machine, It should be port
 |04|Within a month machine should manufacture.|
 |05|Machine should work continuously for 3 hours.|
 ## Problem definition version 1.2
-Design a semiautomatic paper or plastic cup crushing machine. Machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft. The budget of machine should not exceed more than Rs3000. Machine should work for 3 hours without any interruption 
+Design a <b>semi-automatic paper or plastic cup crushing machine</b>. Machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft. The budget of machine should not exceed more than Rs3000. Machine should work for 3 hours without any interruption 
 ## 1.5 Establish Functions
           table 5: Identified function
 |Sr .No|     Function|
