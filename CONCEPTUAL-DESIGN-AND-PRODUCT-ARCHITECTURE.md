@@ -3,10 +3,10 @@
     Table 1: List of all identified functions.
 |Sr .No| Functions|
 |-----|----------|
-|01|If no paper cups are present to crush, machine should give an indication|
+|01|If no cups are present to crush, machine should give an indication|
 |02|One by one paper cup should transfer to crushing unit|
 |03|Stop crushing when dumping container is full|
-|04|Dumping of crushed paper cups must be automatic|
+|04|Dumping of crushed cups must be automatic|
 |05|Storing crushed cups in a container|
 |06|Identification of paper cups|
 |07|Give an indication when the dumping system is fully filled|
