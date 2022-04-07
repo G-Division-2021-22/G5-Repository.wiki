@@ -5,7 +5,7 @@
 
 |Sr.No| Questions| Answer| Objective/Function/Constraint|
 |-----|----------|-------|------------------------------|
-|1.|what type of machine it should be?(automatic/manual)|The machine should be <b>Semiautomatic</b>.| Objective|
+|1.|what type of machine it should be?(automatic/manual)|The machine should be <b>Semi-automatic</b>.| Objective|
 |2.|Work of the machine?| <b><i>To crush paper or plastic cups</i></b>.| Objective|
 |3.|Budget of the machine?|It should be around <b>3000 rs</b>.|Constraint|
 |4.|Should the machine be portable or fixed?| The machine should be <b>portable</b>.| Objective|
@@ -35,7 +35,7 @@
 |04|Machine should be portable.|
 |05|Machine should be good-looking.|
 ## Problem definition version 1.1
-Design a <b>semi-automatic paper or plastic cup crushing machine</b>, It should be portable & user friendly, machine must not exceed the size more than 2ft x
+Design a <b>Semi-automatic paper or plastic cup crushing machine</b>, It should be portable & user friendly, machine must not exceed the size more than 2ft x
  2ft x 2ft, Machine should be able to crush 2 cups at a time, budget of machine should be around Rs3000  and it should work for 3 hours continuously.
 ## 1.4 Identify Constraints
          table 4:Identified Constraints 
@@ -47,7 +47,7 @@ Design a <b>semi-automatic paper or plastic cup crushing machine</b>, It should 
 |04|Within a month machine should manufacture.|
 |05|Machine should work continuously for 3 hours.|
 ## Problem definition version 1.2
-Design a <b>semi-automatic paper or plastic cup crushing machine</b>. Machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft. The budget of machine should not exceed more than Rs3000. Machine should work for 3 hours without any interruption 
+Design a <b>Semi-automatic paper or plastic cup crushing machine</b>. Machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft. The budget of machine should not exceed more than Rs3000. Machine should work for 3 hours without any interruption 
 ## 1.5 Establish Functions
           table 5: Identified function
 |Sr .No|     Function|
@@ -61,7 +61,7 @@ Design a <b>semi-automatic paper or plastic cup crushing machine</b>. Machine sh
 |07|One by one paper cup transfer to the machine for crushing.|
 |08|Machine should give an indication when no cups are present to crush.|
 ## Problem definition version 1.3
-Design a <b> semi-automatic paper or plastic cup crushing machine</b>, the machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft.The budget of machine is Rs 3000. The machine should crush 1 cup at a time and store the crushed cup into a container. The machine should work for 3 hours without any interruption. 
+Design a <b> Semi-automatic paper or plastic cup crushing machine</b>, the machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft.The budget of machine is Rs 3000. The machine should crush 1 cup at a time and store the crushed cup into a container. The machine should work for 3 hours without any interruption. 
 
 
 
