@@ -4,17 +4,15 @@
 |Sr .No| Functions|
 |-----|----------|
 |01|If no paper cups are present to crush, machine should give an indication|
-|02|Storing of paper cups to be crushed should present above the crushing unit|
-|03|One by one paper cup should transfer to crushing unit|
-|04|Stop crushing when dumping container is full|
-|05|Dumping of crushed paper cups must be automatic|
-|06|Storing crushed cups in a container|
-|07|Identification of paper cups|
-|08|Identifying cups are present or not in the storage of crushing|
-|09|Give an indication when the dumping system is fully filled|
-|10|It should give an indication when the entire process is completed|
-|11|Machine should work on both, battery as well as electricity|
-|12|It should Work continuously for 3 hours, without any interruptions|
+|02|One by one paper cup should transfer to crushing unit|
+|03|Stop crushing when dumping container is full|
+|04|Dumping of crushed paper cups must be automatic|
+|05|Storing crushed cups in a container|
+|06|Identification of paper cups|
+|07|Give an indication when the dumping system is fully filled|
+|08|It should give an indication when the entire process is completed|
+|09|Machine should work on both, battery as well as electricity|
+|10|It should Work continuously for 3 hours, without any interruptions|
 ## 2.2 Function Tree
 ![function tree](https://user-images.githubusercontent.com/97503862/151833298-9fe33bf6-3cb1-4487-8411-cc0b9bbf65a9.png)
 
@@ -55,7 +53,7 @@
        table 2 Pugh Chart
   |Design Objectives| Weightage| Harish T| Laxmi |Harsh | Siddhant|
   |-----------------|----------|---------|-------|------|---------|
-  |Aesthetic        |  5       |   +    | +    | +  | --      |
+  |Aesthetic        |  5       |   +    | +    | --  | --      |
   |Cost             |  9       |   -   | -   | ++   | ++      |
   | Safety          |  8       |   +    | +    | -   | -      |
   |Maintenance        |  5       |   --   | --   | +  | +      |
