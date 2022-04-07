@@ -1,6 +1,6 @@
 # 1. Problem Definition
 #  Need statement:-
-##   <b><i>Automatic Cup Crusher Machine</b></i>: KLE Cafeteria and KLE canteen is planning to dispose of its used cups to a disposal unit by crushing the cups to minimize the size of the cups during transportation. Design an automatic machine for the same.  
+##   <b><i>Automatic Cup Crusher Machine</b></i>: KLE Cafeteria and KLE Canteen is planning to dispose of its used cups to a disposal unit by crushing the cups to minimize the size of the cups during transportation. Design an automatic machine for the same.  
 
 
 |Sr.No| Questions| Answer| Objective/Function/Constraint|
