@@ -14,12 +14,12 @@
 |09|Machine should work on both, battery as well as electricity|
 |10|It should Work continuously for 3 hours, without any interruptions|
 ## 2.2 Function Tree
-![EXPO TREEE 1223 - Copy](https://user-images.githubusercontent.com/97503862/162176829-8df430e5-02d0-4dc5-af62-796b13076a2b.png)
+![expo tree final](https://user-images.githubusercontent.com/97503862/162232368-a04dcb97-4259-4e63-b2c4-06610c55729f.png)
 
 ## 2.3 Function Clustering
 
 
-![DCBJGTAGSIUUJUJHJY](https://user-images.githubusercontent.com/97503862/162176843-db00d476-0266-4588-8d93-e76d021f8c2a.png)
+![expo tree clustering final](https://user-images.githubusercontent.com/97503862/162232381-99b9c2e1-0de1-4411-a021-693b843f7d9d.png)
 
 
 
