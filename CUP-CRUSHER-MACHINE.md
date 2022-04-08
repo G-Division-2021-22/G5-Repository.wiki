@@ -22,9 +22,9 @@
 |-----|--------------------------|------------|
 |1.|Number of cups to be crushed |The machine should crush 2 cups at a time.|
 |2.|Weight of machine |It should be easy to carry and transportable.|
-|4.|Machine should work on power batteries or switch board |The machine should work on power batteries.|
-|5.|Cost|The machine should be affordable.|
-|6.|what type of machine it should be (automatic/manual)| Machine should be Semi-Automatic.|
+|3.|Machine should work on power batteries or switch board |The machine should work on power batteries.|
+|4.|Cost|The machine should be affordable.|
+|5.|what type of machine it should be (automatic/manual)| Machine should be Semi-Automatic.|
 ## 1.3 Identifying Client's Objectives
           table 3: Objectives identified
 |Sr .No| Objectives|
