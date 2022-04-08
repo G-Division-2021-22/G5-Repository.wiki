@@ -42,12 +42,13 @@ Design a <b>Semi-automatic paper or plastic cup crushing machine</b>, It should 
 |Sr .No|   Constraints|
 |-----|--------------|
 |01|Weight of machine should be 2 Kgs.|
-|02|Dimensions of machine 2ft x 2ft x 2ft.|
+|02|Dimensions of machine must not exceed more than 2ft x 2ft x 2ft.|
 |30|Budget of machine, Rs 3000 .|
 |04|Within a month machine should manufacture.|
 |05|Machine should work continuously for 3 hours.|
 ## Problem definition version 1.2
-Design a <b>Semi-automatic paper or plastic cup crushing machine</b>. Machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft. The budget of machine should not exceed more than Rs3000. Machine should work for 3 hours without any interruption 
+Design a <b>Semi-automatic paper or plastic cup crushing machine</b>. Machine should be portable and user friendly.Machine must not exceed the size more than 2ft x
+ 2ft x 2ft. The budget of machine should not exceed more than Rs3000. Machine should work for 3 hours without any interruption 
 ## 1.5 Establish Functions
           table 5: Identified function
 |Sr .No|     Function|
@@ -61,7 +62,8 @@ Design a <b>Semi-automatic paper or plastic cup crushing machine</b>. Machine sh
 |07|One by one paper cup transfer to the machine for crushing.|
 |08|Machine should give an indication when no cups are present to crush.|
 ## Problem definition version 1.3
-Design a <b> Semi-automatic paper or plastic cup crushing machine</b>, the machine should be portable and user friendly which should have a size of 2ft x 2ft x 2ft.The budget of machine is Rs 3000. The machine should crush 1 cup at a time and store the crushed cup into a container. The machine should work for 3 hours without any interruption. 
+Design a <b> Semi-automatic paper or plastic cup crushing machine</b>, the machine should be portable and user friendly ,machine should must not exceed the size more than 2ft x
+ 2ft x 2ft.The budget of machine is Rs 3000. The machine should crush 1 cup at a time and store the crushed cup into a container. The machine should work for 3 hours without any interruption. 
 
 
 
